@@ -1,0 +1,8 @@
+# filepath: c:\Users\Usama\Desktop\health_risk_mlops\config\client_config.yaml
+client:
+  id: client_001
+  location: hospital_A
+  data_path: ./data/client_001/
+  batch_size: 32
+  epochs: 1
+  learning_rate: 0.01

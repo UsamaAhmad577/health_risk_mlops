@@ -1,0 +1,8 @@
+# requirements.txt
+torch
+flwr
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn

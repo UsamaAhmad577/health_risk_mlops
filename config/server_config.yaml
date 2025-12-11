@@ -1,0 +1,9 @@
+# filepath: c:\Users\Usama\Desktop\health_risk_mlops\config\server_config.yaml
+server:
+  host: 0.0.0.0
+  port: 8080
+  fl_rounds: 3
+  min_clients: 2
+storage:
+  model_dir: ./models
+  data_dir: ./data

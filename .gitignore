@@ -1,0 +1,23 @@
+# Virtual Environment
+.venv/
+venv/
+
+# Python Caches
+__pycache__/
+*.pyc
+
+# Streamlit Caches
+.streamlit/
+
+# MLOps Artifacts (Crucial!)
+/artifacts/
+/data/
+/models/
+*.pkl
+*.h5
+
+# OS/System Files
+.DS_Store
+
+# Docker/Monitoring Logs
+/logs/

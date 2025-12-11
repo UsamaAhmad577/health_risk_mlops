@@ -1,0 +1,24 @@
+# filepath: c:\Users\Usama\Desktop\health_risk_mlops\pipelines\ci_cd_pipeline.yml
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  lint-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: 3.10
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Run linters
+        run: pip install flake8 && flake8 .
+      - name: Run basic tests
+        run: echo "Add tests and commands here"

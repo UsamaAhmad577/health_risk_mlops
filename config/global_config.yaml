@@ -1,0 +1,17 @@
+# filepath: c:\Users\Usama\Desktop\health_risk_mlops\config\global_config.yaml
+project:
+  name: health_risk_mlops
+  seed: 42
+  data_sources:
+    - wearables
+    - air_quality
+    - weather
+training:
+  model_type: random_forest
+  n_estimators: 100
+  random_state: 42
+federated:
+  rounds: 3
+  min_clients: 2
+monitoring:
+  psi_threshold: 0.2

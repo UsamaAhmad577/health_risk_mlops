@@ -1,0 +1,36 @@
+# filepath: c:\Users\Usama\Desktop\health_risk_mlops\pipelines\k8s_deployment.yaml
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: health-risk-api
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: health-risk-api
+  template:
+    metadata:
+      labels:
+        app: health-risk-api
+    spec:
+      containers:
+        - name: api
+          image: yourrepo/health-risk-api:latest
+          ports:
+            - containerPort: 8000
+          env:
+            - name: MODEL_PATH
+              value: /app/models/model.joblib
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: health-risk-service
+spec:
+  selector:
+    app: health-risk-api
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 8000
+  type: LoadBalancer
